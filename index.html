@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1 Row 3 Column Bootstrap</title>
+  <!-- Bootstrap CSS -->
+  <link rel="icon"
+   type="image/png"
+   size="32x32"
+   href="./image/favicon-32x32.png"/> 
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .card-box {
+      padding: 30px;
+      border-radius: 12px;
+      color: white;
+      /* text-align: center; */
+      height: 100%;
+      align-items:flex-start;
+    }
+    .sedan { background: #e67e22; }   /* Orange */
+    .suv { background: #3498db; }     /* Blue */
+    .luxury { background: #2c3e50; }  /* Dark */
+    .btn-custom {
+      border-radius: 30px;
+      padding: 8px 20px;
+      margin-top:15px;
+    }
+    .icon{
+      width:10px;
+      margin-top:4px;
+      margin-left:5px;
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <div class="row g-4">
+      
+      <!-- Column 1 -->
+      <div class="col-12 col-md-4">
+        <div class="card-box sedan">
+          <img src="./images/icon-sedans.svg">
+          <h2>SEDANS</h2>
+          <p>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+          <a href="#" class="btn btn-light btn-custom">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-12 col-md-4">
+        <div class="card-box suv">
+          <img src="./images/icon-suvs.svg">
+          <h2>SUVS</h2>
+          <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
+          <a href="#" class="btn btn-light btn-custom">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="col-12 col-md-4">
+        <div class="card-box luxury">
+          <img src="./images/icon-luxury.svg">
+          <h2>LUXURY</h2>
+          <p>Cruise in the best car brands without the bloated prices. Enjoy enhanced comfort of a luxury rental and arrive in style.</p>
+          <a href="#" class="btn btn-light btn-custom">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
